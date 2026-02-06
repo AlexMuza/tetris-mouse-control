@@ -1,0 +1,16 @@
+﻿# Исключения для Windows
+Thumbs.db
+Desktop.ini
+
+# Исключения для редакторов кода
+.vscode/
+.idea/
+*.swp
+
+# Исключения для Node.js (если будет использоваться)
+node_modules/
+npm-debug.log*
+
+# Исключения для временных файлов
+*.tmp
+*.log

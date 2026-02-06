@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Тетрис на Canvas (управление мышью)</title>
+  <!-- Встроенный базовый стиль, можно доработать в style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="game-wrapper">
+      <canvas id="gameCanvas" width="300" height="600"></canvas>
+      <div class="side-panel">
+        <h1 class="title">Тетрис</h1>
+        <div class="info-block">
+          <div class="stat">
+            <span>Счёт:</span>
+            <span id="score">0</span>
+          </div>
+          <div class="stat">
+            <span>Рекорд:</span>
+            <span id="highScore">0</span>
+          </div>
+          <div class="stat">
+            <span>Линии:</span>
+            <span id="lines">0</span>
+          </div>
+          <div class="stat">
+            <span>Уровень:</span>
+            <span id="level">1</span>
+          </div>
+        </div>
+
+        <div class="panels">
+          <div class="panel">
+            <div class="panel-title">Следующая фигура</div>
+            <canvas id="nextCanvas" width="120" height="120"></canvas>
+          </div>
+          <div class="panel">
+            <div class="panel-title">Удержанная фигура</div>
+            <canvas id="holdCanvas" width="120" height="120"></canvas>
+          </div>
+        </div>
+
+        <div class="buttons">
+          <button id="startBtn">Старт</button>
+          <button id="pauseBtn">Пауза</button>
+          <button id="restartBtn">Рестарт</button>
+        </div>
+
+        <div class="help">
+          <h2>Управление мышью</h2>
+          <ul>
+            <li>Горизонтальное положение курсора — колонка фигуры</li>
+            <li>Вертикальное положение — скорость падения</li>
+            <li>ЛКМ — поворот</li>
+            <li>ПКМ — жёсткий сброс (hard drop)</li>
+            <li>Средняя кнопка — удержание фигуры (hold)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/constants.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>
+
